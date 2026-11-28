@@ -1,0 +1,13 @@
+Task 5: Ethical Web Scraping
+
+Which sections of Wikipedia are restricted from crawling?
+
+- Wikipedia restricts crawlers from accessing certain sections of its website, including special pages, dynamically generated pages, API paths, article deletion discussions, administrative pages, and copyright investigations. However, Wikipedia generally welcomes friendly, low-speed crawlers that access regular article pages.
+
+Are there specific rules for certain user agents?
+
+- Yes. Wikipedia disallows several spiders, crawlers, and robots, especially those that make excessive requests, ignore HTTP 429 rate-limit responses, or fail to follow robots.txt rules. Some restricted bots include MJ12bot, wget, grub-client, NPBot, and WebReaper. Wikipedia also sets specific crawling instructions for certain bots. For example, SemrushBot is asked to wait five seconds between requests.
+
+Why do websites use robots.txt, and how does it promote ethical web scraping?
+
+- Websites use robots.txt to communicate which pages automated crawlers should avoid and to help manage website traffic. Following these rules promotes ethical web scraping by reducing unnecessary requests, respecting website owners' preferences, and helping prevent servers from becoming overloaded.
