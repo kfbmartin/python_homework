@@ -1,0 +1,7 @@
+The main challenge I faced during this assignment was learning how to read and write XPath. Since I was previously a front-end engineer, I already had a strong understanding of CSS selectors and the DOM. However, XPath was new to me, and I had to learn how to navigate parent, child, descendant, and sibling elements.
+
+Another challenge I faced was understanding the difference between `find_element()` and `find_elements()`. I learned that one returns a single element while the other returns a list of elements. This was particularly helpful when extracting multiple authors from the Durham County Library website and multiple links from the OWASP website.
+
+I also encountered issues with `webdriver.Chrome(service=ChromeService(ChromeDriverManager().install()))` throwing an error. To resolve this issue, I switched to `webdriver.Chrome()`, which uses Selenium Manager to automatically manage the ChromeDriver.
+
+Overall, this assignment helped me build upon my previous front-end development experience while learning new techniques for extracting structured data from websites using Python and Selenium.
