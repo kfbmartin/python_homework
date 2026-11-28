@@ -4,6 +4,7 @@ import pandas as pd
 
 from selenium import webdriver
 from selenium.webdriver.common.by import By
+from webdriver_manager.chrome import ChromeDriverManager
 
 # Initialize the Chrome WebDriver using Selenium Manager.
 # ChromeDriverManager was initially used but caused a
@@ -59,5 +60,5 @@ df.to_csv("get_books.csv", index=False)
 with open("get_books.json", "w") as file:
     json.dump(results, file, indent=4)
 
-    # Close the web browser and terminate the WebDriver session
-    driver.quit()
+# Close the web browser and terminate the WebDriver session
+driver.quit()
